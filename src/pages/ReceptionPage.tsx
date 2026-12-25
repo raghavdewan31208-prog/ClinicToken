@@ -12,6 +12,7 @@ import {
   Stethoscope,
   UserX,
 } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { useQueue } from '../context/QueueContext';
 import { Header } from '../components/Header';
 import { Footer } from '../components/Footer';
@@ -379,9 +380,9 @@ export function ReceptionPage() {
                 <span>
                   <strong>Clinic WhatsApp not configured:</strong> Patient-to-clinic WhatsApp buttons
                   are disabled until a clinic WhatsApp number is set in{' '}
-                  <a href="/doctor" className="font-bold underline">
+                  <Link to="/doctor" className="font-bold underline">
                     Clinic Settings
-                  </a>{' '}
+                  </Link>{' '}
                   or <code>VITE_CLINIC_WHATSAPP</code>.
                 </span>
               </div>

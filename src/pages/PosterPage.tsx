@@ -12,7 +12,9 @@ export function PosterPage() {
   usePageMeta('Printable QR Poster — NoWait Clinic', 'en');
 
   const fallbackOrigin =
-    typeof window !== 'undefined' ? window.location.origin : 'https://nowait-clinic.app';
+    typeof window !== 'undefined'
+      ? `${window.location.origin}${import.meta.env.BASE_URL}`
+      : 'https://nowait-clinic.app';
   const bookingUrl = resolveBookingQrUrl(getConfiguredPublicAppUrl(), fallbackOrigin);
   const isLocalQr = isLocalhostUrl(bookingUrl);
 
