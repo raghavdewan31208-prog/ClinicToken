@@ -5,6 +5,8 @@
 
 A live digital token and queue system for small clinics in India — patients book from home, track their turn live, and arrive near their turn instead of waiting in a crowded room, while reception and the doctor manage the same queue from simple dashboards.
 
+**Live demo:** https://raghavdewan31208-prog.github.io/ClinicToken/
+
 ---
 
 ## Current Status
